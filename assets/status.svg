@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-labelledby="t">
+  <title id="t">Open to AI engineer, ML engineer and software engineer roles</title>
+  <style>
+    .txt{font:500 18px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#10301B}
+    .ring{transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+    @keyframes ping{0%{transform:scale(1);opacity:.55}100%{transform:scale(3);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.ring{animation:none;opacity:0}}
+  </style>
+  <rect x=".5" y=".5" width="899" height="55" rx="14" fill="#EAF4EC" stroke="#BFDCC6"/>
+  <circle class="ring" cx="34" cy="28" r="6" fill="#16A34A"/>
+  <circle cx="34" cy="28" r="6" fill="#16A34A"/>
+  <text class="txt" x="58" y="34">Open to AI engineer, ML engineer and software engineer roles</text>
+</svg>

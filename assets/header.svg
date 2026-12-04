@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Anami James A, AI and ML engineer</title>
+  <desc id="d">A notebook-style plot beside the name. A training curve and a validation curve draw themselves, then fade and start again.</desc>
+  <style>
+    .name{font:700 54px "Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;letter-spacing:-1px;fill:#0F1B2D}
+    .line{font:500 23px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:#2F4A68}
+    .ax{font:12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#5F7690}
+    .curve{fill:none;stroke-width:3.5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0}
+    .train{stroke:#2563EB}
+    .val{stroke:#EA580C}
+    .ring{fill:none;stroke-width:2;transform-box:fill-box;transform-origin:center;animation:ping 2.4s ease-out infinite}
+
+    .plot{animation:fade 12s ease-in-out infinite}
+    .train{animation:drawA 12s ease-in-out infinite}
+    .val{animation:drawB 12s ease-in-out infinite}
+    .late{animation:late 12s ease-in-out infinite}
+
+    .t{opacity:0}
+    .t1{opacity:1}
+    .cyc{animation:cycle 12s linear infinite both}
+    .t2{animation-delay:4s}
+    .t3{animation-delay:8s}
+
+    @keyframes fade{0%{opacity:0}4%{opacity:1}90%{opacity:1}97%,100%{opacity:0}}
+    @keyframes drawA{0%{stroke-dashoffset:1}36%,100%{stroke-dashoffset:0}}
+    @keyframes drawB{0%,4%{stroke-dashoffset:1}42%,100%{stroke-dashoffset:0}}
+    @keyframes late{0%,42%{opacity:0}48%,100%{opacity:1}}
+    @keyframes ping{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.6);opacity:0}}
+    @keyframes cycle{0%{opacity:0}2.5%{opacity:1}30.8%{opacity:1}33.3%,100%{opacity:0}}
+
+    @media (prefers-reduced-motion:reduce){
+      .plot,.train,.val,.late,.cyc,.ring{animation:none}
+      .ring{display:none}
+      .t2,.t3{opacity:0}
+      .t1{opacity:1}
+    }
+  </style>
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#DCE5F0" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="300" rx="18" fill="#F4F7FB"/>
+  <rect width="900" height="300" rx="18" fill="url(#g)"/>
+  <rect x=".5" y=".5" width="899" height="299" rx="17.5" fill="none" stroke="#CBD8E8"/>
+
+  <text class="name" x="46" y="132">Anami James A</text>
+  <text class="line t t1 cyc" x="48" y="182">AI and ML engineer</text>
+  <text class="line t t2 cyc" x="48" y="182">I like knowing why a model works</text>
+  <text class="line t t3 cyc" x="48" y="182">Fraud detection, RAG and graph networks</text>
+
+  <g class="plot">
+    <path d="M530 50V240H820" fill="none" stroke="#9FB2C8" stroke-width="2"/>
+    <text class="ax" x="534" y="44">loss</text>
+    <text class="ax" x="772" y="260">epochs</text>
+
+    <path class="curve train" pathLength="1" d="M530 70 C565 130 600 185 645 205 S745 226 810 230"/>
+    <path class="curve val" pathLength="1" d="M530 74 C565 125 600 165 640 172 C685 180 735 168 762 150 C782 138 800 132 810 128"/>
+
+    <g class="late">
+      <circle cx="810" cy="230" r="5" fill="#2563EB"/>
+      <circle class="ring" cx="810" cy="230" r="5" stroke="#2563EB"/>
+      <circle cx="810" cy="128" r="5" fill="#EA580C"/>
+      <circle class="ring" cx="810" cy="128" r="5" stroke="#EA580C"/>
+      <text class="ax" x="822" y="234">train</text>
+      <text class="ax" x="822" y="132">validation</text>
+    </g>
+  </g>
+</svg>
