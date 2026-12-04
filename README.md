@@ -21,7 +21,11 @@ My projects usually end as something you can open and use, most often a Streamli
 ## Just pushed
 
 <!-- RECENT:START -->
-_This list fills in by itself once the workflow runs._
+- [**Automate-Your-Calendar-with-AI**](https://github.com/Anamijames/Automate-Your-Calendar-with-AI): In this project, I will demonstrate how to build an AI workflow in n8n that uses ChatGPT to turn a short message into a Google Calendar event. I'm doing this project to learn about AI workflow, using n8n and configure dynamic expressions and a system message for accurate scheduling. <sub>(pushed yesterday)</sub>
+- [**URL-Shortener**](https://github.com/Anamijames/URL-Shortener): URL Shortener powered by a Python Flask API, a PostgreSQL database, and a Redis cache running together on the machine. <sub>(Python, pushed yesterday)</sub>
+- [**GNN**](https://github.com/Anamijames/GNN): A Graph Neural Network (GNN) and temporal encoder framework designed for multi-node time-series forecasting and regression on IT sector financial data. <sub>(Python, pushed 2 days ago)</sub>
+- [**BloodGlucoMonitor-UsingESP32**](https://github.com/Anamijames/BloodGlucoMonitor-UsingESP32): This project trains a calibration model that maps NIR sensor readings (from a MAX30102) to blood glucose (mg/dL), saves model coefficients, and uploads them automatically to an ESP32 device running maj_proj.ino. <sub>(C++, pushed 2 days ago)</sub>
+- [**Monte_Carlo_parallel_processing**](https://github.com/Anamijames/Monte_Carlo_parallel_processing): High-performance parallel Monte Carlo simulation system for financial risk management, option pricing, and Value at Risk (VaR) analysis built with Python, NumPy, and multiprocessing. <sub>(Python, pushed 21 days ago)</sub>
 <!-- RECENT:END -->
 
 ## Toolbox
