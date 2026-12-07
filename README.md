@@ -21,11 +21,11 @@ My projects usually end as something you can open and use, most often a Streamli
 ## Just pushed
 
 <!-- RECENT:START -->
-- [**Seismic-Reporter-Agentic-AI**](https://github.com/Anamijames/Seismic-Reporter-Agentic-AI): An AI-powered seismic intelligence platform leveraging Retrieval-Augmented Generation (RAG), FAISS vector search, and Groq LLMs to ingest, process, and query USGS earthquake documentation and telemetry. <sub>(Python, pushed today)</sub>
-- [**Automate-Your-Calendar-with-AI**](https://github.com/Anamijames/Automate-Your-Calendar-with-AI): In this project, I will demonstrate how to build an AI workflow in n8n that uses ChatGPT to turn a short message into a Google Calendar event. I'm doing this project to learn about AI workflow, using n8n and configure dynamic expressions and a system message for accurate scheduling. <sub>(pushed 3 days ago)</sub>
-- [**URL-Shortener**](https://github.com/Anamijames/URL-Shortener): URL Shortener powered by a Python Flask API, a PostgreSQL database, and a Redis cache running together on the machine. <sub>(Python, pushed 3 days ago)</sub>
-- [**GNN**](https://github.com/Anamijames/GNN): A Graph Neural Network (GNN) and temporal encoder framework designed for multi-node time-series forecasting and regression on IT sector financial data. <sub>(Python, pushed 4 days ago)</sub>
-- [**BloodGlucoMonitor-UsingESP32**](https://github.com/Anamijames/BloodGlucoMonitor-UsingESP32): This project trains a calibration model that maps NIR sensor readings (from a MAX30102) to blood glucose (mg/dL), saves model coefficients, and uploads them automatically to an ESP32 device running maj_proj.ino. <sub>(C++, pushed 4 days ago)</sub>
+- [**MultiModel-Fraud-Detection-System**](https://github.com/Anamijames/MultiModel-Fraud-Detection-System): This repository contains a fraud-detection workflow built around the IEEE-CIS / Vesta e-commerce fraud dataset. It includes a model-training notebook, a Streamlit app for live prediction, the raw CSV inputs, and the saved model artifacts needed to run inference. <sub>(Jupyter Notebook, pushed today)</sub>
+- [**Seismic-Reporter-Enterprise-RAG**](https://github.com/Anamijames/Seismic-Reporter-Enterprise-RAG): An AI-powered seismic intelligence platform leveraging Retrieval-Augmented Generation (RAG), FAISS vector search, and Groq LLMs to ingest, process, and query USGS earthquake documentation and telemetry. <sub>(Python, pushed yesterday)</sub>
+- [**Automate-Your-Calendar-with-AI**](https://github.com/Anamijames/Automate-Your-Calendar-with-AI): In this project, I will demonstrate how to build an AI workflow in n8n that uses ChatGPT to turn a short message into a Google Calendar event. I'm doing this project to learn about AI workflow, using n8n and configure dynamic expressions and a system message for accurate scheduling. <sub>(pushed 4 days ago)</sub>
+- [**URL-Shortener**](https://github.com/Anamijames/URL-Shortener): URL Shortener powered by a Python Flask API, a PostgreSQL database, and a Redis cache running together on the machine. <sub>(Python, pushed 4 days ago)</sub>
+- [**GNN**](https://github.com/Anamijames/GNN): A Graph Neural Network (GNN) and temporal encoder framework designed for multi-node time-series forecasting and regression on IT sector financial data. <sub>(Python, pushed 5 days ago)</sub>
 <!-- RECENT:END -->
 
 ## Toolbox
