@@ -14,9 +14,9 @@ My projects usually end as something you can open and use, most often a Streamli
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [**Fraud detection**](https://github.com/Anamijames/MultiModel-Fraud-Detection-System) (team project) | Finds fraud in 590K transactions where only 3.5% are fraudulent. We judged models on F1 and ROC-AUC instead of accuracy, because a model that flags nothing already scores 96.5% accuracy. Tuned XGBoost came out on top with F1 0.63 and ROC-AUC 0.93 on a held-out test set. | Python, scikit-learn, SMOTE, XGBoost, LightGBM, Optuna, Streamlit |
-| [**Offline Manga Studio**](https://github.com/Anamijames/Offline-Manga-Studio) | Translate Chinese, Japanese and Korean manga, manhua and manhwa pages into English entirely on your own machine. Text is detected with RapidOCR, translated by a local Qwen model running in Ollama, and typeset back into the original speech bubbles. | Python, OpenCV, Numpy, Pillow, RapidOCR, Qwen Ollama Local Model(LLM), Streamlit |
-| [**Seismic Reporter**](https://github.com/Anamijames/Seismic_Reporter_Agentic_AI) | Answers questions about earthquakes in plain English by retrieving from USGS data (RAG), with a Streamlit interface and CI. | Python, RAG, Streamlit, GitHub Actions |
+| [**Fraud detection**](https://github.com/Anamijames/MultiModel-Fraud-Detection-System) (team project)<br>[Live demo](https://multimodel-fraud-detection-system.streamlit.app/) | Ranks 590K card transactions by fraud risk, where only 3.5% are fraud. Models train on the past and are tested on the future, with leakage-safe features. The best model, LightGBM, reaches ROC-AUC 0.913 and PR-AUC 0.562 on the test set. The app scores single payments or CSV batches and shows what drove a score. | Python, pandas, NumPy, scikit-learn, LightGBM, XGBoost, CatBoost, Optuna, Plotly, Streamlit |
+| [**Offline Manga Studio**](https://github.com/Anamijames/Offline-Manga-Studio) | Translates Chinese, Japanese and Korean manga, manhua and manhwa pages into English entirely on your own machine. It finds the text and speech bubbles, translates each page in context with a local model, removes the original lettering and typesets the English back in. Runs on CPU, as a web app or from the command line. | Python, RapidOCR, ONNX Runtime, OpenCV, NumPy, Pillow, Qwen via Ollama, Streamlit, Docker |
+| [**Seismic Reporter**](https://github.com/Anamijames/Seismic-Reporter-Enterprise-RAG)<br>[Live demo](https://seismic-reporter.streamlit.app/) | Answers questions about the last 30 days of earthquakes from the live USGS feed, with links to the source events. It combines meaning and keyword search, re-ranks the results, calculates counts and rankings directly instead of asking the LLM, and withholds answers the evidence does not support. | Python, FAISS, BM25, Sentence Transformers, cross-encoder re-ranking, Groq, Streamlit, pytest, Docker, GitHub Actions |
 
 
 ## Just pushed
@@ -31,16 +31,51 @@ My projects usually end as something you can open and use, most often a Streamli
 
 ## Toolbox
 
+**Languages and data**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+
+**Machine learning**
+
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-1A6AB1?style=flat-square)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=flat-square)
+![CatBoost](https://img.shields.io/badge/CatBoost-B8860B?style=flat-square)
 ![Optuna](https://img.shields.io/badge/Optuna-3F5FA8?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-5B4B8A?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Graph neural networks](https://img.shields.io/badge/Graph_neural_networks-0F766E?style=flat-square)
+
+**LLMs and retrieval**
+
+![RAG](https://img.shields.io/badge/RAG-5B4B8A?style=flat-square)
+![Sentence Transformers](https://img.shields.io/badge/Sentence_Transformers-B45309?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![Ragas](https://img.shields.io/badge/Ragas-7C3AED?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
+
+**Vision and OCR**
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Pillow](https://img.shields.io/badge/Pillow-3B6E8F?style=flat-square)
+![RapidOCR](https://img.shields.io/badge/RapidOCR-1F6FEB?style=flat-square)
+![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square&logo=onnx&logoColor=white)
+
+**Apps, data stores and tooling**
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
 ## Commit trail
 
