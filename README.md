@@ -15,8 +15,9 @@ My projects usually end as something you can open and use, most often a Streamli
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [**Fraud detection**](https://github.com/Anamijames/MultiModel-Fraud-Detection-System) (team project) | Finds fraud in 590K transactions where only 3.5% are fraudulent. We judged models on F1 and ROC-AUC instead of accuracy, because a model that flags nothing already scores 96.5% accuracy. Tuned XGBoost came out on top with F1 0.63 and ROC-AUC 0.93 on a held-out test set. | Python, scikit-learn, SMOTE, XGBoost, LightGBM, Optuna, Streamlit |
+| [**Offline Manga Studio**](https://github.com/Anamijames/Offline-Manga-Studio) | Translate Chinese, Japanese and Korean manga, manhua and manhwa pages into English entirely on your own machine. Text is detected with RapidOCR, translated by a local Qwen model running in Ollama, and typeset back into the original speech bubbles. | Python, OpenCV, Numpy, Pillow, RapidOCR, Qwen Ollama Local Model(LLM), Streamlit |
 | [**Seismic Reporter**](https://github.com/Anamijames/Seismic_Reporter_Agentic_AI) | Answers questions about earthquakes in plain English by retrieving from USGS data (RAG), with a Streamlit interface and CI. | Python, RAG, Streamlit, GitHub Actions |
-| [**Diabetes risk predictor**](https://github.com/Anamijames/Diabetes-Prediction-App-Using-Decision-Tree) | A decision tree on the Pima Indians Diabetes data, tuned with GridSearchCV. The app warns when a value crosses a clinical threshold and shows which features drove the prediction. | Python, scikit-learn, Streamlit |
+
 
 ## Just pushed
 
